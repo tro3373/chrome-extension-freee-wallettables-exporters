@@ -42,7 +42,7 @@
       $(e)
         .find(tagCol)
         .each((i, ed) => {
-          row.push(`"${$(ed).text()}"`);
+          row.push(`"${$(ed).text().replace(/"/g, '""')}"`);
         });
       list.push(row);
     });
